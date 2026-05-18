@@ -1,0 +1,223 @@
+/* =========================
+   GOOGLE FONTS
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Inter:wght@100..900&family=Cormorant+Garamond:wght@300..700&display=swap');
+
+@import "tailwindcss";
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --background: #000000;
+  --foreground: #f5f5f5;
+
+  --muted: rgba(255, 255, 255, 0.55);
+  --soft: rgba(255, 255, 255, 0.08);
+
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+/* =========================
+   RESET
+========================= */
+
+
+/* =========================
+   HTML + BODY
+========================= */
+
+body {
+  overflow-x: hidden;
+  background: var(--background);
+  color: var(--foreground);
+
+  font-family: 'Inter', sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  text-rendering: optimizeLegibility;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+/* =========================
+   TEXT + UI ELEMENTS
+========================= */
+p,
+button,
+a,
+span,
+li,
+input,
+textarea,
+label {
+  font-family: 'Inter', sans-serif;
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* =========================
+   IMAGES
+========================= */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   BUTTON DEFAULT
+========================= */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+/* =========================
+   INPUTS
+========================= */
+input,
+textarea {
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+/* =========================
+   CUSTOM FONTS
+========================= */
+.font-luxury {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-ballet {
+  font-family: 'Ballet', cursive;
+}
+
+/* =========================
+   TEXT SELECTION
+========================= */
+::selection {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* =========================
+   GRAIN OVERLAY
+========================= */
+.grain {
+  position: relative;
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+
+  opacity: 0.05;
+  mix-blend-mode: soft-light;
+
+  pointer-events: none;
+}
+
+/* =========================
+   SLOW TRANSITIONS
+========================= */
+.slow {
+  transition: all 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.slower {
+  transition: all 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================
+   ATMOSPHERIC BLUR
+========================= */
+.blur-atmosphere {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* =========================
+   HIDDEN NAV STYLE
+========================= */
+.hidden-nav {
+  opacity: 0.45;
+  transition: opacity 0.8s ease;
+}
+
+.hidden-nav:hover {
+  opacity: 1;
+}
+
+/* =========================
+   MINIMAL TEXT
+========================= */
+.muted {
+  color: var(--muted);
+}
+
+.soft-border {
+  border: 1px solid var(--border);
+}
+
+/* =========================
+   CINEMATIC IMAGE
+========================= */
+.cinematic-image {
+  filter: brightness(0.82) contrast(1.05) saturate(0.92);
+  transition: all 1.8s ease;
+}
+
+.cinematic-image:hover {
+  filter: brightness(0.95) contrast(1.08) saturate(1);
+  transform: scale(1.02);
+}
