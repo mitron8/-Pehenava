@@ -2,6 +2,7 @@
    GOOGLE FONTS
 ========================= */
 @import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Inter:wght@100..900&family=Cormorant+Garamond:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:wght@300..700&family=Great+Vibes&family=Inter:wght@100..900&display=swap');
 
 @import "tailwindcss";
 
@@ -220,4 +221,16 @@ textarea {
 .cinematic-image:hover {
   filter: brightness(0.95) contrast(1.08) saturate(1);
   transform: scale(1.02);
+}
+
+/* =========================
+   LUXURY FONTS
+========================= */
+
+.font-cinzel {
+  font-family: "Cinzel", serif;
+}
+
+.font-vibes {
+  font-family: "Great Vibes", cursive;
 }

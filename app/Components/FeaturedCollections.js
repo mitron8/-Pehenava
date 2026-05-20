@@ -125,7 +125,7 @@ export default function LuxuryCarousel() {
                 }}
                 className="mt-14 border border-white/20 bg-white/5 backdrop-blur-md px-8 py-4 text-[10px] uppercase tracking-[0.45em] text-white/80"
               >
-                Explore Slowly
+                Explore Collection
               </motion.button>
             </motion.div>
           </AnimatePresence>

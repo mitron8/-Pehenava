@@ -7,9 +7,6 @@ const Hero = () => {
   return (
     <section className="relative h-screen w-full overflow-hidden bg-black">
 
-      {/* BACKGROUND */}
-     
-
       {/* OVERLAY */}
       <div className="absolute inset-0 bg-black/35 z-[1]" />
 
@@ -50,7 +47,8 @@ const Hero = () => {
         {/* ANIMATED TEXT */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{
             duration: 1.8,
             delay: 0.3,
@@ -58,7 +56,15 @@ const Hero = () => {
           }}
           className="text-start"
         >
-          <p
+          <motion.p
+            initial={{ opacity: 0, y: 60 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{
+              duration: 2,
+              delay: 0.4,
+              ease: [0.22, 1, 0.36, 1],
+            }}
             className="
               font-inter
               uppercase
@@ -73,25 +79,33 @@ const Hero = () => {
               max-w-[1200px]
             "
           >
-            handcrafted sarees, kurtis,and <br/>  ethnic wear designed 
-            
-            for  every &emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <br/> graceful woman.
-          </p>
+            handcrafted sarees, kurtis,and <br /> ethnic wear designed
+            for every &emsp;&emsp;&emsp;
+            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            <br />
+            graceful woman.
+          </motion.p>
 
           {/* BUTTON */}
           <motion.button
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
             transition={{
-              duration: 1.8,
-              delay: 1,
+              duration: 0.4,
+              delay: 0,
+              ease: "easeOut",
+            }}
+            whileHover={{
+              backgroundColor: "rgba(255,255,255,1)",
+              color: "#000",
+              scale: 1.03,
             }}
             className="
               mt-8
               border
-              border-2
-              border-white
-              bg-white/20
+              border-white/40
+              bg-white/10
               backdrop-blur-md
               px-8
               py-4
@@ -101,9 +115,6 @@ const Hero = () => {
               text-white
               transition-all
               duration-700
-              hover:bg-white
-              hover:text-black
-             
             "
           >
             Explore Collection
